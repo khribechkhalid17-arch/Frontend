@@ -1,0 +1,267 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f1115;
+  color: #e8e8ec;
+}
+
+header {
+  background: linear-gradient(135deg, #1a1c23, #2a1f3d);
+  border-bottom: 1px solid #2a2d38;
+  color: #f5f3ff;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 0.3px;
+}
+header .tagline {
+  margin-top: 0.4rem;
+  color: #a9a5c9;
+  font-size: 0.9rem;
+}
+
+.container {
+  display: flex;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+aside {
+  flex: 0 0 300px;
+}
+main {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-form {
+  background: #171921;
+  border: 1px solid #2a2d38;
+  padding: 1.5rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  position: sticky;
+  top: 1rem;
+}
+.book-form h2 {
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+  color: #f5f3ff;
+}
+.book-form input,
+.book-form select,
+.book-form textarea {
+  width: 100%;
+  padding: 0.65rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #2f3240;
+  border-radius: 8px;
+  background: #0f1115;
+  color: #e8e8ec;
+}
+.book-form input::placeholder,
+.book-form textarea::placeholder {
+  color: #6b6f7d;
+}
+.book-form input:focus,
+.book-form select:focus,
+.book-form textarea:focus {
+  outline: none;
+  border-color: #7c6bd8;
+}
+.book-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+.field-error {
+  display: block;
+  color: #ff8080;
+  font-size: 0.78rem;
+  margin: -0.3rem 0 0.6rem;
+}
+.form-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.4rem;
+}
+
+button {
+  background: linear-gradient(135deg, #7c6bd8, #5a4bc4);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+button:hover {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+button.delete {
+  background: linear-gradient(135deg, #e05c5c, #b83e3e);
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+.filters input,
+.filters select {
+  flex: 1;
+  min-width: 140px;
+  padding: 0.65rem;
+  border-radius: 8px;
+  border: 1px solid #2f3240;
+  background: #171921;
+  color: #e8e8ec;
+}
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: #7c6bd8;
+}
+
+.state-message {
+  color: #9a9ba8;
+  padding: 2rem 0;
+  text-align: center;
+  font-style: italic;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.book-card {
+  background: #171921;
+  border: 1px solid #2a2d38;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s, border-color 0.2s;
+}
+.book-card:hover {
+  transform: translateY(-5px);
+  border-color: #4c3f96;
+}
+.book-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.book-info {
+  padding: 1rem;
+}
+.book-info h3 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  color: #f5f3ff;
+}
+.author {
+  color: #9a9ba8;
+  font-style: italic;
+}
+.genre {
+  display: inline-block;
+  background: #2c2440;
+  color: #c3b7f0;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  margin: 0.5rem 0;
+}
+.rating {
+  color: #f0c14b;
+  font-size: 0.9rem;
+}
+.year {
+  color: #9a9ba8;
+  font-size: 0.85rem;
+}
+.desc {
+  font-size: 0.85rem;
+  color: #b7b8c2;
+  margin: 0.5rem 0;
+}
+.card-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.card-buttons button {
+  flex: 1;
+  padding: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.recommendations {
+  background: #171921;
+  border: 1px solid #2a2d38;
+  padding: 1.5rem;
+  border-radius: 14px;
+  margin-bottom: 2rem;
+}
+.recommendations h2 {
+  color: #f5f3ff;
+}
+
+.toast {
+  position: fixed;
+  top: 1.2rem;
+  right: 1.2rem;
+  padding: 0.8rem 1.3rem;
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  animation: slide-in 0.25s ease-out;
+}
+.toast-success {
+  background: linear-gradient(135deg, #3fb37f, #2b8a5f);
+}
+.toast-error {
+  background: linear-gradient(135deg, #e05c5c, #b83e3e);
+}
+@keyframes slide-in {
+  from {
+    transform: translateX(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+h2 {
+  color: #f5f3ff;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 760px) {
+  .container {
+    flex-direction: column;
+  }
+  aside {
+    flex: none;
+    width: 100%;
+  }
+  .book-form {
+    position: static;
+  }
+}
